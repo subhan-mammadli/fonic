@@ -156,6 +156,10 @@ $ python project.py --base-url https://api.openai.com/v1 \
     --model gpt-4o-mini samples/example.py process
 ```
 
+Other OpenAI-compatible providers such as OpenRouter, Google Gemini, and OpenAI
+work the same way. If Groq changes its model catalog, choose a current model
+from <https://console.groq.com/docs/models> and pass it with `--model`.
+
 Expected failures are reported clearly:
 
 ```console
