@@ -2,6 +2,8 @@
 
 #### Video Demo: https://youtu.be/-BzwLF-A3xE
 
+[![CS50P Certificate](https://img.shields.io/badge/CS50P-Certificate-brightgreen)](https://cs50.harvard.edu/certificates/579af940-6f19-499c-ac61-84d2d53c831a)
+
 #### Description:
 
 Fonic is a command-line Python program that suggests a clear, descriptive name
@@ -226,6 +228,14 @@ expressions, object-oriented programming, third-party libraries, command-line
 arguments, unit tests, and a clean project layout. It also required reading
 the documentation of `argparse`, `ast`, `pathlib`, `openai`, `python-dotenv`,
 and `pytest`.
+
+## Certificate
+
+Fonic was completed as the final project for CS50's Introduction to
+Programming with Python. The certificate was awarded in 2026.
+
+- [Verify the CS50P certificate](https://cs50.harvard.edu/certificates/579af940-6f19-499c-ac61-84d2d53c831a)
+- [PDF copy of the certificate](CS50P.pdf)
 
 ## Acknowledgements
 
