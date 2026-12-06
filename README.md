@@ -1,6 +1,6 @@
 # Fonic
 
-#### Video Demo: <PASTE YOUR YOUTUBE URL HERE>
+#### Video Demo: https://youtu.be/-BzwLF-A3xE
 
 #### Description:
 
